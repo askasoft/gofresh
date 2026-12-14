@@ -17,7 +17,7 @@ type FieldError struct {
 	Message string `json:"message,omitempty"`
 }
 
-func (fe FieldError) Error() string {
+func (fe *FieldError) Error() string {
 	return fmt.Sprintf("(%s: %s: %s)", fe.Code, fe.Field, fe.Message)
 }
 
